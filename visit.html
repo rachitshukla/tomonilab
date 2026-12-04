@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Visit · Tomoni Lab</title>
+<meta name="description" content="Open bench is Thursday, 6 to 9 p.m. Any age, zero experience is fine. Save a bench.">
+<meta name="theme-color" content="#FCFAF2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EB6101'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'%3E%E5%85%B1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@700;900&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  /* Pick the colour set before paint: a saved choice, else Fuyu for dark mode, else Everyday. */
+  (function () {
+    var r = document.documentElement, s = null, t = r.getAttribute('data-theme');
+    try { s = localStorage.getItem('tomoni-season'); } catch (e) {}
+    if (!s && (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches))) s = 'fuyu';
+    if (s && s !== 'everyday') r.setAttribute('data-season', s);
+  })();
+</script>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Tomoni Lab, home"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html">The boards</a>
+      <a href="builds.html">Builds</a>
+      <a href="visit.html" aria-current="page">Visit</a>
+      <a class="btn btn-deep" href="visit.html#save">Save a bench</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Visit</p>
+      <h1>Come on in. Shoes can stay on.</h1>
+    </div>
+    <p class="lede">Open bench is Thursday, 6 to 9 p.m. Phones can go in the cubby. We seat people by project, never by age.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap who">
+    <dl>
+      <div class="row"><dt>Kids</dt><dd>Seven and up. Under 12, bring a grown-up, and the grown-up builds too. No answering email from the stool.</dd></div>
+      <div class="row"><dt>Teens</dt><dd>Robots, synths, LEDs on everything in their room. Somewhere to be on a Friday that isn't a group chat.</dd></div>
+      <div class="row"><dt>Grown-ups</dt><dd>Engineers who miss making things. People who've never touched a breadboard. They end up at the same table.</dd></div>
+      <div class="row"><dt>Everyone</dt><dd>Families, neighbors, the retired guy who knows everything about motors.</dd></div>
+    </dl>
+    <div class="mix rv">
+      <p class="eyebrow">Why we mix ages</p>
+      <p class="big">Whoever figured it out five minutes ago is the best teacher in the room. Sometimes that's an eleven-year-old.</p>
+      <p>Kids explain things without jargon. Grown-ups show up with patience and a trunk full of broken stuff. The AI handles the tedious bits, like which pin is ground.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--ground-2);transition:background-color .5s">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">The room</p>
+        <h2>A quiet craft studio that happens to own soldering irons.</h2>
+      </div>
+      <p class="lede">Light wood, paper labels and a long shelf of finished builds, all switched on.</p>
+    </div>
+    <div class="room" data-stagger>
+      <div class="card is-deep">
+        <svg viewBox="0 0 300 110" aria-hidden="true"><path d="M10 80a40 40 0 0 1 80 0M22 80a28 28 0 0 1 56 0M34 80a16 16 0 0 1 32 0M90 80a40 40 0 0 1 80 0M102 80a28 28 0 0 1 56 0M114 80a16 16 0 0 1 32 0M170 80a40 40 0 0 1 80 0M182 80a28 28 0 0 1 56 0M194 80a16 16 0 0 1 32 0M250 80a40 40 0 0 1 80 0M50 110a40 40 0 0 1 80 0M130 110a40 40 0 0 1 80 0M210 110a40 40 0 0 1 80 0"/><circle cx="24" cy="66" r="6" fill="#EB6101" stroke="none" class="blinker" style="animation:blink 1.4s steps(1) infinite"/></svg>
+        <h3>Circuit seigaiha</h3>
+        <p>An old wave pattern drawn as copper traces. The orange dot is an LED. Walls, tote bags, this website.</p>
+      </div>
+      <div class="card">
+        <h3>Zones</h3>
+        <ul class="zones">
+          <li><span class="kanji">玄関</span><span><b>Genkan.</b> The entry. Cubbies, the indigo curtain, whatever got built today.</span></li>
+          <li><span class="kanji">作業台</span><span><b>Benches.</b> Big shared tables. Laptops, parts trays, fume fans.</span></li>
+          <li><span class="kanji">部品</span><span><b>Parts wall.</b> Clear jars. You learn the names just by looking.</span></li>
+          <li><span class="kanji">静</span><span><b>Quiet corner.</b> Books, a big screen, room to think.</span></li>
+          <li><span class="kanji">棚</span><span><b>Show shelf.</b> Finished builds, plugged in and running.</span></li>
+        </ul>
+      </div>
+      <div class="card warm">
+        <h3>Materials</h3>
+        <ul class="bul">
+          <li>Light wood benches and pegboard walls</li>
+          <li>Indigo noren curtain at the door</li>
+          <li>Paper labels on clear parts jars</li>
+          <li>Cork floor, for dropped parts and dropped people</li>
+          <li>Stools at two heights</li>
+          <li>A long shelf of finished builds, all switched on</li>
+        </ul>
+      </div>
+      <div class="card ink">
+        <h3>What it feels like</h3>
+        <div class="words"><span>Calm bench</span><span>Solder smell</span><span>Ink on paper</span><span>Warm wood</span><span>The click when it works</span><span>Patient</span><span>Half-finished</span><span>Every age</span><span>Curious</span></div>
+        <p>At 9 the sign goes up: お疲れ様, otsukaresama. Nice work today. Irons off, parts back in the drawer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Colour sets · tap one</p>
+        <h2>One everyday set. Four for the seasons.</h2>
+      </div>
+      <p class="lede">Each season of builds gets its own colours, the way Heian court robes did. After a year, members see green and pink on a poster and know spring projects are starting. Tap one and the whole site changes.</p>
+    </div>
+    <div class="seasons">
+      <div class="sets" role="group" aria-label="Colour sets">
+        <button class="set" type="button" data-set="everyday" aria-pressed="true"><span class="sw"><i style="background:#FCFAF2"></i><i style="background:#165E83"></i><i style="background:#EB6101"></i><i style="background:#223A70"></i></span><span><b>Everyday: Ai and Shu</b><small>Indigo and vermilion on silk white. What the lab looks like most of the year.</small></span></button>
+        <button class="set" type="button" data-set="haru" aria-pressed="false"><span class="sw"><i style="background:#FCFAF2"></i><i style="background:#68BE8D"></i><i style="background:#F4B3C2"></i><i style="background:#223A70"></i></span><span><b>Haru (spring): Wakatake and Toki</b><small>Young bamboo and ibis pink. Sensors, plants, first builds.</small></span></button>
+        <button class="set" type="button" data-set="natsu" aria-pressed="false"><span class="sw"><i style="background:#FCFAF2"></i><i style="background:#223A70"></i><i style="background:#00A3AF"></i><i style="background:#F8B500"></i></span><span><b>Natsu (summer): Kon and Asagi</b><small>Night navy and water blue. Robots and things that go outside.</small></span></button>
+        <button class="set" type="button" data-set="aki" aria-pressed="false"><span class="sw"><i style="background:#FBF2E3"></i><i style="background:#EB6101"></i><i style="background:#F8B500"></i><i style="background:#1C1C1C"></i></span><span><b>Aki (autumn): Shu and Yamabuki</b><small>Maple red and gold. Lights, sound, costume props.</small></span></button>
+        <button class="set" type="button" data-set="fuyu" aria-pressed="false"><span class="sw"><i style="background:#1C1C1C"></i><i style="background:#165E83"></i><i style="background:#EB6101"></i><i style="background:#FCFAF2"></i></span><span><b>Fuyu (winter): Sumi and Ai</b><small>Ink black, indigo, one ember. Screens, games, gifts.</small></span></button>
+      </div>
+      <div class="poster">
+        <div class="top"><span class="logo"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</span><span class="mono" data-season-short>All year</span></div>
+        <div class="art">
+          <svg viewBox="0 0 300 160" aria-hidden="true"><path d="M60 30h100l20-20h120M90 70h110l20-20h80M140 110h80l20-20h60"/><circle cx="160" cy="30" r="6"/><circle cx="200" cy="70" r="6"/><circle class="on" cx="220" cy="110" r="7"/></svg>
+          <span class="mono">Open build night</span>
+          <div><h3>Make a lamp that knows it's going to rain.</h3><p>One ESP32, twelve LEDs, about an hour. We've got the parts. Bring a friend, or make one here.</p></div>
+        </div>
+        <div class="foot"><span><b>Any age.</b> Zero experience is fine.</span><a class="btn btn-deep" href="#save" style="min-height:42px">Save a bench</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="save" style="background:var(--ground-2);transition:background-color .5s">
+  <div class="wrap book">
+    <div>
+      <p class="eyebrow">Save a bench</p>
+      <h2>Tell us you're coming. We'll put the parts out.</h2>
+      <p class="lede" style="margin-top:16px">Your first build takes about an hour, and it blinks. You don't need to bring anything.</p>
+      <dl class="facts">
+        <div><dt>When</dt><dd>Thursday, 6 to 9 p.m.</dd></div>
+        <div><dt>Where</dt><dd><span class="tbd">[ADDRESS]</span></dd></div>
+        <div><dt>Cost</dt><dd><span class="tbd">[PRICE]</span></dd></div>
+        <div><dt>Ages</dt><dd>7 and up. Under 12 with a grown-up who builds too.</dd></div>
+      </dl>
+    </div>
+    <div>
+      <form class="bench" id="bench-form" novalidate>
+        <div class="two">
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"><span class="hint">Only for a reminder the day before.</span></div>
+        </div>
+        <fieldset class="field">
+          <legend>Who's coming</legend>
+          <div class="radios">
+            <label><input type="radio" name="who" value="just me" checked><span>Just me</span></label>
+            <label><input type="radio" name="who" value="me and a kid"><span>Me and a kid</span></label>
+            <label><input type="radio" name="who" value="a few of us"><span>A few of us</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-night">Which night</label>
+          <select id="f-night" name="night">
+            <option>This Thursday</option>
+            <option>Next Thursday</option>
+            <option>The one after that</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-idea">What do you want to make?</label>
+          <textarea id="f-idea" name="idea" placeholder="A light that turns on when the dog's at the door"></textarea>
+          <span class="hint">Describe it like you'd tell a friend. "No idea yet" is fine too.</span>
+        </div>
+        <button class="btn btn-spark" type="submit" style="justify-self:start"><span class="dot"></span>Save a bench</button>
+      </form>
+      <div class="done" id="bench-done" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Questions people ask</p>
+        <h2>Before you come in</h2>
+      </div>
+      <p class="lede">Anything else, ask at the front desk. Someone there has probably broken the same thing.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Do I need to bring a laptop?</summary><p>No. Every bench has a laptop with the AI helper open. Bring yours if you want to take the code home.</p></details>
+      <details><summary>I've never touched a breadboard. Is that a problem?</summary><p>No. Most people haven't. Night one, you make an LED blink. That's the whole plan.</p></details>
+      <details><summary>Does the AI just write the code for me?</summary><p>It writes a first draft and explains it line by line. You decide what to build, do the wiring, and press upload. Pasting code you don't get teaches you nothing, so we'll ask you what line 9 does.</p></details>
+      <details><summary>Can I take my build home?</summary><p>Yes. Or put it on the show shelf for a week first. People like seeing it run.</p></details>
+      <details><summary>What if I break something?</summary><p>Say so out loud. Someone will wander over. Parts are cheap, and most first builds don't work the first time.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+        <p class="sign">Make it blink.</p>
+        <p style="color:var(--muted);margin:0;font-size:15.5px">共に (tomoni): together. A laptop and an AI at every bench.</p>
+      </div>
+      <div>
+        <h4>Open bench</h4>
+        <ul>
+          <li><b>Thursday, 6 to 9 p.m.</b></li>
+          <li>Any age. Zero experience is fine.</li>
+          <li><span class="tbd">[ADDRESS]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="boards.html">The boards</a></li>
+          <li><a href="builds.html">Builds</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="visit.html#save">Save a bench</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Colour set</h4>
+        <div class="picker" role="group" aria-label="Colour set"></div>
+        <p class="picker-label" data-season-name>Everyday: Ai and Shu</p>
+      </div>
+    </div>
+    <div class="base"><span>© <span data-year>2026</span> Tomoni Lab</span><span>ESP32 · ARDUINO · RASPBERRY PI</span><span>Irons off, lights out at 9.</span></div>
+  </div>
+</footer>
+<script src="assets/boards.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

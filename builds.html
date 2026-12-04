@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Builds · Tomoni Lab</title>
+<meta name="description" content="Lamps, games and gadgets people make at Tomoni Lab, and the twelve lines that start them all.">
+<meta name="theme-color" content="#FCFAF2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EB6101'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'%3E%E5%85%B1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@700;900&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  /* Pick the colour set before paint: a saved choice, else Fuyu for dark mode, else Everyday. */
+  (function () {
+    var r = document.documentElement, s = null, t = r.getAttribute('data-theme');
+    try { s = localStorage.getItem('tomoni-season'); } catch (e) {}
+    if (!s && (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches))) s = 'fuyu';
+    if (s && s !== 'everyday') r.setAttribute('data-season', s);
+  })();
+</script>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Tomoni Lab, home"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html">The boards</a>
+      <a href="builds.html" aria-current="page">Builds</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn btn-deep" href="visit.html#save">Save a bench</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Builds</p>
+      <h1>Stuff people make. Mostly on a Thursday.</h1>
+    </div>
+    <p class="lede">Lamps, games and gadgets that fix some small annoyance at home. Every one of these started as a blinking LED.</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="filters" id="filters" role="group" aria-label="Filter builds">
+      <button class="filter" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="filter" type="button" data-f="esp32" aria-pressed="false">ESP32</button>
+      <button class="filter" type="button" data-f="arduino" aria-pressed="false">Arduino</button>
+      <button class="filter" type="button" data-f="pi" aria-pressed="false">Raspberry Pi</button>
+      <button class="filter" type="button" data-f="fun" aria-pressed="false">For fun</button>
+      <button class="filter" type="button" data-f="fix" aria-pressed="false">Fixes something</button>
+      <button class="filter" type="button" data-f="learn" aria-pressed="false">Learn a thing</button>
+    </div>
+    <div class="grid-4" data-stagger>
+      <article class="card proj" data-tags="esp32 fun">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M95 92a28 28 0 0 1 8-55 38 38 0 0 1 72-6 30 30 0 0 1 33 61z" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><g fill="var(--accent)">
+          <circle cx="118" cy="72" r="5" class="blinker"/><circle cx="140" cy="72" r="5"/><circle cx="162" cy="72" r="5" class="blinker"/><circle cx="184" cy="72" r="5"/></g><path d="M120 106l-6 16M150 106l-6 16M180 106l-6 16" stroke="var(--primary)" stroke-width="4" stroke-linecap="round"/></svg></div>
+        <div class="body"><div class="row"><span class="board">ESP32</span><span class="kind">For fun</span></div><h3>Weather lamp</h3><p>Glows blue when tomorrow looks wet. Twelve LEDs and a free weather feed.</p></div>
+      </article>
+      <article class="card proj" data-tags="esp32 fix">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M118 96h64l-8 40h-48z" fill="var(--spark)"/><path d="M150 96V60M150 76c-20-2-30-14-30-28 18 0 28 10 30 28zM150 66c4-18 16-26 32-26 0 16-12 26-32 26z" fill="var(--hi)" stroke="#2c7a55" stroke-width="3"/><path d="M150 96V58" stroke="#2c7a55" stroke-width="3"/><rect x="190" y="70" width="10" height="44" rx="2" fill="var(--head)"/><path d="M212 40a16 16 0 0 1 0 22M222 32a28 28 0 0 1 0 38" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" class="blinker"/></svg></div>
+        <div class="body"><div class="row"><span class="board">ESP32</span><span class="kind">Fixes something</span></div><h3>Thirsty plant</h3><p>A soil sensor that texts you before the basil gives up.</p></div>
+      </article>
+      <article class="card proj" data-tags="arduino fun">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="70" y="56" width="160" height="60" rx="14" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><circle cx="104" cy="86" r="16" fill="var(--primary)"/><circle cx="196" cy="86" r="16" fill="var(--spark)"/><circle cx="150" cy="40" r="12" fill="var(--hi)" class="blinker"/><path d="M150 52v4" stroke="var(--head)" stroke-width="3"/></svg></div>
+        <div class="body"><div class="row"><span class="board">ARDUINO</span><span class="kind">For fun</span></div><h3>Reaction game</h3><p>Two buttons, one light. Parents lose more than they expect.</p></div>
+      </article>
+      <article class="card proj" data-tags="pi fun">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="60" y="104" width="150" height="10" rx="3" fill="var(--head)"/><path d="M150 104c-4-26 10-40 30-40 14 0 22 8 26 16l14 2-12 8c0 10-6 14-16 14z" fill="var(--hi)"/><circle cx="188" cy="76" r="3" fill="#1c1c1c"/><rect x="226" y="62" width="40" height="30" rx="5" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><circle cx="246" cy="77" r="8" fill="var(--primary)"/><circle cx="258" cy="66" r="3" fill="var(--spark)" class="blinker"/></svg></div>
+        <div class="body"><div class="row"><span class="board">RASPBERRY PI</span><span class="kind">For fun</span></div><h3>Bird camera</h3><p>Takes a photo when something lands on the feeder. Mostly squirrels.</p></div>
+      </article>
+      <article class="card proj" data-tags="esp32 fix">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="96" y="30" width="80" height="96" rx="8" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><circle cx="136" cy="90" r="24" fill="none" stroke="var(--head)" stroke-width="3"/><circle cx="136" cy="90" r="8" fill="var(--head)"/><circle cx="136" cy="52" r="10" fill="none" stroke="var(--head)" stroke-width="3"/><rect x="196" y="66" width="34" height="18" rx="3" fill="var(--primary)"/><circle cx="224" cy="75" r="3" fill="var(--spark)" class="blinker"/><path d="M176 75h20" stroke="var(--spark)" stroke-width="3" stroke-dasharray="4 4"/></svg></div>
+        <div class="body"><div class="row"><span class="board">ESP32</span><span class="kind">Fixes something</span></div><h3>New brain, old thing</h3><p>That speaker from 2012 still sounds great. Give it a new controller and a remote.</p></div>
+      </article>
+      <article class="card proj" data-tags="arduino learn">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="62" y="44" width="176" height="74" rx="10" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><g fill="var(--primary)"><rect x="76" y="78" width="14" height="28" rx="3"/><rect x="96" y="78" width="14" height="28" rx="3"/><rect x="116" y="78" width="14" height="28" rx="3" fill="var(--spark)" class="blinker"/><rect x="136" y="78" width="14" height="28" rx="3"/><rect x="156" y="78" width="14" height="28" rx="3"/><rect x="176" y="78" width="14" height="28" rx="3"/><rect x="196" y="78" width="14" height="28" rx="3"/><rect x="216" y="78" width="14" height="28" rx="3"/></g><circle cx="90" cy="60" r="7" fill="var(--head)"/><path d="M110 60h110" stroke="var(--accent)" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/></svg></div>
+        <div class="body"><div class="row"><span class="board">ARDUINO</span><span class="kind">Learn a thing</span></div><h3>Pocket synth</h3><p>Eight buttons and a speaker. You'll learn loops by accident.</p></div>
+      </article>
+      <article class="card proj" data-tags="esp32 fix">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M90 120V58l50-30 50 30v62z" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><rect x="126" y="80" width="28" height="40" fill="var(--primary)"/><circle cx="210" cy="78" r="18" fill="var(--hi)" opacity=".35" class="blinker"/><circle cx="210" cy="78" r="8" fill="var(--hi)"/><path d="M230 46l6-8M240 60l8-4" stroke="var(--head)" stroke-width="3" stroke-linecap="round"/><text x="232" y="122" font-family="IBM Plex Mono, monospace" font-size="14" fill="var(--muted)">shh</text></svg></div>
+        <div class="body"><div class="row"><span class="board">ESP32</span><span class="kind">Fixes something</span></div><h3>Quiet doorbell</h3><p>A soft light in place of a chime, for houses with a sleeping baby.</p></div>
+      </article>
+      <article class="card proj" data-tags="pi learn">
+        <div class="art"><svg viewBox="0 0 300 150" aria-hidden="true"><rect x="104" y="46" width="92" height="62" rx="22" fill="var(--surface)" stroke="var(--head)" stroke-width="3"/><g fill="var(--primary)"><rect x="128" y="70" width="6" height="16" rx="3"/><rect x="140" y="62" width="6" height="32" rx="3" class="blinker"/><rect x="152" y="66" width="6" height="24" rx="3"/><rect x="164" y="72" width="6" height="12" rx="3" class="blinker"/></g><path d="M214 56a24 24 0 0 1 0 42M226 46a40 40 0 0 1 0 62" fill="none" stroke="var(--spark)" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="body"><div class="row"><span class="board">RASPBERRY PI</span><span class="kind">Learn a thing</span></div><h3>Tiny voice helper</h3><p>A voice assistant the size of a soap bar. You decide what it says back.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--ground-2);transition:background-color .5s">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Night one</p>
+        <h2>Twelve lines. One LED. About an hour.</h2>
+      </div>
+      <p class="lede">This is the whole program. The orange bar shows the line the board is running right now. Slide the number and it blinks faster, which feels better than it sounds.</p>
+    </div>
+    <div class="blink-demo">
+      <pre class="code" id="blink-code" aria-label="Arduino Blink sketch"><span class="ln"><i>1</i><span style="color:#8f8a80">// Night one: make GPIO 2 blink.</span></span><span class="ln"><i>2</i><span style="color:#5cc6cf">const int</span> LED = <span style="color:#F8B500">2</span>;</span><span class="ln"><i>3</i></span><span class="ln"><i>4</i><span style="color:#5cc6cf">void</span> setup() {</span><span class="ln"><i>5</i>  pinMode(LED, OUTPUT);</span><span class="ln"><i>6</i>}</span><span class="ln"><i>7</i></span><span class="ln"><i>8</i><span style="color:#5cc6cf">void</span> loop() {</span><span class="ln"><i>9</i>  digitalWrite(LED, <span style="color:#EB6101">HIGH</span>);</span><span class="ln"><i>10</i>  delay(<span style="color:#F8B500" class="ms">500</span>);</span><span class="ln"><i>11</i>  digitalWrite(LED, LOW);</span><span class="ln"><i>12</i>  delay(<span style="color:#F8B500" class="ms">500</span>);</span><span class="ln"><i>13</i>}</span></pre>
+      <div class="bread">
+        <svg viewBox="0 0 360 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs><pattern id="holes" width="14" height="14" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="4" height="4" rx="1" fill="#cfc8b6"/></pattern>
+            <radialGradient id="g"><stop offset="0" stop-color="#EB6101" stop-opacity=".7"/><stop offset="1" stop-color="#EB6101" stop-opacity="0"/></radialGradient></defs>
+          <rect x="30" y="150" width="300" height="120" rx="8" fill="#f7f3ea" stroke="#d8d0bd"/>
+          <rect x="40" y="160" width="280" height="100" fill="url(#holes)"/>
+          <rect x="50" y="40" width="160" height="70" rx="6" fill="var(--pcb-esp)"/>
+          <rect x="140" y="50" width="62" height="50" rx="3" fill="#c9ced3"/>
+          <text x="58" y="104" font-family="IBM Plex Mono, monospace" font-size="9" fill="#fff" opacity=".8">GPIO 2</text>
+          <path d="M70 110v40q0 14 14 14h96" fill="none" stroke="var(--spark)" stroke-width="4" stroke-linecap="round"/>
+          <path d="M110 110v26q0 14 14 14h160v96h-16" fill="none" stroke="#1c1c1c" stroke-width="4" stroke-linecap="round"/>
+          <rect x="180" y="158" width="44" height="14" rx="7" fill="#e9d9b8" stroke="#b9a57e"/><path d="M190 158v14M198 158v14M206 158v14" stroke="#c0392b" stroke-width="3"/><path d="M214 158v14" stroke="#8a5a2b" stroke-width="3"/>
+          <path d="M224 165h30v40" fill="none" stroke="#9aa0a6" stroke-width="3"/>
+          <circle class="glow" cx="262" cy="196" r="56" fill="url(#g)" style="opacity:0"/>
+          <path d="M248 228v-28a14 14 0 0 1 28 0v28z" fill="#f6c7a8" stroke="#c2703a" stroke-width="2"/>
+          <path class="glow" d="M248 228v-28a14 14 0 0 1 28 0v28z" fill="#EB6101" style="opacity:0"/>
+          <path d="M256 228v22M268 228v18" stroke="#9aa0a6" stroke-width="3"/>
+          <text x="194" y="152" font-family="IBM Plex Mono, monospace" font-size="10" fill="#6c675f">220Ω</text>
+        </svg>
+        <span class="state">Pin 2 is <b id="led-state">LOW</b></span>
+        <label class="speed" for="speed">delay <input type="range" id="speed" min="80" max="1000" step="20" value="500"> <span id="speed-v">500 ms</span></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">How it usually goes</p>
+        <h2>From one LED to the show shelf.</h2>
+      </div>
+      <p class="lede">Most first builds don't work the first time. Ours didn't either. It didn't work? Good. Let's find out why.</p>
+    </div>
+    <div class="steps">
+      <div class="trace"></div>
+      <div class="step"><span class="num">01</span><h3>Start small</h3><p>You make an LED blink. Then you make it blink faster.</p><span class="meta">Night one · about an hour</span></div>
+      <div class="step"><span class="num">02</span><h3>Mess around</h3><p>Add a button. Add a buzzer. Ask the AI "what happens if I..." and try it.</p><span class="meta">Buttons, buzzers, sensors</span></div>
+      <div class="step"><span class="num">03</span><h3>Make your thing</h3><p>Walk in with your own idea. Somebody will have the part for it.</p><span class="meta">Your project, your pace</span></div>
+      <div class="step"><span class="num">04</span><h3>Pass it on</h3><p>Put it on the shelf, switched on. Next week a newcomer asks how you did it.</p><span class="meta">Show it, explain it</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="rules">
+    <div>
+      <p class="eyebrow">Parts jar label</p>
+      <h2>220Ω resistors. Red, red, brown.</h2>
+    </div>
+    <ul>
+      <li>Take what you need.</li>
+      <li>Tell the front desk when it's low.</li>
+      <li>Grab a breadboard from drawer B. It's the white one full of holes.</li>
+      <li>The iron is 350 °C. It doesn't care how old you are.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+        <p class="sign">Make it blink.</p>
+        <p style="color:var(--muted);margin:0;font-size:15.5px">共に (tomoni): together. A laptop and an AI at every bench.</p>
+      </div>
+      <div>
+        <h4>Open bench</h4>
+        <ul>
+          <li><b>Thursday, 6 to 9 p.m.</b></li>
+          <li>Any age. Zero experience is fine.</li>
+          <li><span class="tbd">[ADDRESS]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="boards.html">The boards</a></li>
+          <li><a href="builds.html">Builds</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="visit.html#save">Save a bench</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Colour set</h4>
+        <div class="picker" role="group" aria-label="Colour set"></div>
+        <p class="picker-label" data-season-name>Everyday: Ai and Shu</p>
+      </div>
+    </div>
+    <div class="base"><span>© <span data-year>2026</span> Tomoni Lab</span><span>ESP32 · ARDUINO · RASPBERRY PI</span><span>Irons off, lights out at 9.</span></div>
+  </div>
+</footer>
+<script src="assets/boards.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

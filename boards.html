@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>The boards · Tomoni Lab</title>
+<meta name="description" content="Exploded views of the ESP32-S3, Arduino Uno and Raspberry Pi 5 on every bench.">
+<meta name="theme-color" content="#FCFAF2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23EB6101'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'%3E%E5%85%B1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@700;900&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  /* Pick the colour set before paint: a saved choice, else Fuyu for dark mode, else Everyday. */
+  (function () {
+    var r = document.documentElement, s = null, t = r.getAttribute('data-theme');
+    try { s = localStorage.getItem('tomoni-season'); } catch (e) {}
+    if (!s && (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches))) s = 'fuyu';
+    if (s && s !== 'everyday') r.setAttribute('data-season', s);
+  })();
+</script>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Tomoni Lab, home"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="boards.html" aria-current="page">The boards</a>
+      <a href="builds.html">Builds</a>
+      <a href="visit.html">Visit</a>
+      <a class="btn btn-deep" href="visit.html#save">Save a bench</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">The boards</p>
+      <h1>Three small computers. Here's what's inside.</h1>
+    </div>
+    <p class="lede">Scroll and each board comes apart, one layer at a time. Drag sideways to turn it. Point at a part in the list to pick it out. Nothing here needs a screwdriver.</p>
+  </div>
+</section>
+
+<section class="explode" id="esp32" data-board="esp32">
+  <div class="wrap sticky">
+    <div class="scene" role="img" aria-label="Exploded view of an ESP32-S3 DevKit, layer by layer."></div>
+    <div class="panel">
+      <p class="board-intro">Drawer A · the blue ones</p>
+      <h2>ESP32-S3</h2>
+      <p class="lede">Wi-Fi and Bluetooth on a board the size of a stick of gum. The one for anything that talks to your phone or checks the weather.</p>
+      <ol class="parts"></ol>
+      <div class="progress"><span>Assembled</span><span class="bar"><i></i></span><span>Apart</span></div>
+      <div class="explode-ctrl"><button type="button" data-act="open">Take it apart</button><button type="button" data-act="close">Put it back</button><button type="button" data-act="scroll">Follow scroll</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="explode" id="uno" data-board="uno">
+  <div class="wrap sticky">
+    <div class="scene" role="img" aria-label="Exploded view of an Arduino Uno, layer by layer."></div>
+    <div class="panel">
+      <p class="board-intro">Drawer B · the teal ones</p>
+      <h2>Arduino Uno</h2>
+      <p class="lede">The sturdy one. Wires push straight into the sockets, it runs on 5 V, and it forgives a lot. Most first builds start here.</p>
+      <ol class="parts"></ol>
+      <div class="progress"><span>Assembled</span><span class="bar"><i></i></span><span>Apart</span></div>
+      <div class="explode-ctrl"><button type="button" data-act="open">Take it apart</button><button type="button" data-act="close">Put it back</button><button type="button" data-act="scroll">Follow scroll</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="explode" id="pi" data-board="pi">
+  <div class="wrap sticky">
+    <div class="scene" role="img" aria-label="Exploded view of a Raspberry Pi 5, layer by layer."></div>
+    <div class="panel">
+      <p class="board-intro">Front desk · ask for one</p>
+      <h2>Raspberry Pi 5</h2>
+      <p class="lede">A whole Linux computer on a card. Slower to start, but it can run a camera, a voice and a screen at once.</p>
+      <ol class="parts"></ol>
+      <div class="progress"><span>Assembled</span><span class="bar"><i></i></span><span>Apart</span></div>
+      <div class="explode-ctrl"><button type="button" data-act="open">Take it apart</button><button type="button" data-act="close">Put it back</button><button type="button" data-act="scroll">Follow scroll</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Side by side</p>
+        <h2>Which one should I grab?</h2>
+      </div>
+      <p class="lede">Short answer: Uno for your first night, ESP32 when it needs Wi-Fi, Pi when it needs a camera or a voice. The long answer is below.</p>
+    </div>
+    <div class="scroll">
+      <table class="compare">
+        <thead><tr><th></th><th>ESP32-S3<span>Drawer A</span></th><th>Arduino Uno<span>Drawer B</span></th><th>Raspberry Pi 5<span>Front desk</span></th></tr></thead>
+        <tbody>
+          <tr><th>What it is</th><td data-l="ESP32-S3">Microcontroller with Wi-Fi</td><td data-l="Uno">Microcontroller</td><td data-l="Pi 5">Small Linux computer</td></tr>
+          <tr><th>Speed</th><td data-l="ESP32-S3"><span class="mono">2 × 240 MHz</span></td><td data-l="Uno"><span class="mono">16 MHz</span></td><td data-l="Pi 5"><span class="mono">4 × 2.4 GHz</span></td></tr>
+          <tr><th>Memory</th><td data-l="ESP32-S3"><span class="mono">512 KB</span> + 8 MB extra</td><td data-l="Uno"><span class="mono">2 KB</span></td><td data-l="Pi 5"><span class="mono">4 or 8 GB</span></td></tr>
+          <tr><th>Wi-Fi and Bluetooth</th><td data-l="ESP32-S3">Yes</td><td data-l="Uno">No</td><td data-l="Pi 5">Yes</td></tr>
+          <tr><th>Pins</th><td data-l="ESP32-S3">About 36 GPIO</td><td data-l="Uno">14 digital, 6 analog</td><td data-l="Pi 5">40-pin header</td></tr>
+          <tr><th>Logic level</th><td data-l="ESP32-S3"><span class="mono">3.3 V</span></td><td data-l="Uno"><span class="mono">5 V</span></td><td data-l="Pi 5"><span class="mono">3.3 V</span></td></tr>
+          <tr><th>You write</th><td data-l="ESP32-S3">Arduino C++ or MicroPython</td><td data-l="Uno">Arduino C++</td><td data-l="Pi 5">Python, mostly</td></tr>
+          <tr><th>Ready in</th><td data-l="ESP32-S3">Under a second</td><td data-l="Uno">Under a second</td><td data-l="Pi 5">About 20 seconds</td></tr>
+          <tr><th>Good first build</th><td data-l="ESP32-S3">Weather lamp</td><td data-l="Uno">Reaction game</td><td data-l="Pi 5">Bird camera</td></tr>
+          <tr><th>Costs about</th><td data-l="ESP32-S3"><span class="mono">$15</span></td><td data-l="Uno"><span class="mono">$27</span></td><td data-l="Pi 5"><span class="mono">$60</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Ask the laptop</p>
+        <h2>Tell it what you're making. It'll pick a board.</h2>
+      </div>
+      <p class="lede">This is the first screen on every bench laptop, cut down to one question. You still do the wiring and press upload.</p>
+    </div>
+    <div class="helper" id="helper">
+      <div class="ask">
+        <h3>What does your idea need?</h3>
+        <p>Tap as many as you like.</p>
+        <div class="needs">
+          <button class="need" type="button" data-need="first" aria-pressed="false">It's my first build</button>
+          <button class="need" type="button" data-need="wifi" aria-pressed="false">It needs the internet</button>
+          <button class="need" type="button" data-need="buttons" aria-pressed="false">Buttons and lights</button>
+          <button class="need" type="button" data-need="battery" aria-pressed="false">It runs on a battery</button>
+          <button class="need" type="button" data-need="camera" aria-pressed="false">It takes photos</button>
+          <button class="need" type="button" data-need="voice" aria-pressed="false">It listens or talks</button>
+          <button class="need" type="button" data-need="screen" aria-pressed="false">It has a screen</button>
+        </div>
+      </div>
+      <div class="term" id="helper-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html"><span class="mark" aria-hidden="true">共</span>Tomoni Lab</a>
+        <p class="sign">Make it blink.</p>
+        <p style="color:var(--muted);margin:0;font-size:15.5px">共に (tomoni): together. A laptop and an AI at every bench.</p>
+      </div>
+      <div>
+        <h4>Open bench</h4>
+        <ul>
+          <li><b>Thursday, 6 to 9 p.m.</b></li>
+          <li>Any age. Zero experience is fine.</li>
+          <li><span class="tbd">[ADDRESS]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="boards.html">The boards</a></li>
+          <li><a href="builds.html">Builds</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="visit.html#save">Save a bench</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Colour set</h4>
+        <div class="picker" role="group" aria-label="Colour set"></div>
+        <p class="picker-label" data-season-name>Everyday: Ai and Shu</p>
+      </div>
+    </div>
+    <div class="base"><span>© <span data-year>2026</span> Tomoni Lab</span><span>ESP32 · ARDUINO · RASPBERRY PI</span><span>Irons off, lights out at 9.</span></div>
+  </div>
+</footer>
+<script src="assets/boards.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
